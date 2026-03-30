@@ -1,0 +1,410 @@
+
+======================================================================
+EXAM 1
+======================================================================
+
+P1: Real vs Copilot (n=48):
+  Pearson:  r =  0.8194, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.817783  ...   47  3.704293e-13   [0.7, 0.89]
+
+
+P1: Real vs Copilot (with Rubric) (n=48):
+  Pearson:  r =  0.8629, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.850991  ...   47  4.828328e-15  [0.75, 0.91]
+
+
+P2: Real vs Copilot (n=48):
+  Pearson:  r =  0.9389, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.936215  ...   47  2.781394e-23  [0.89, 0.96]
+
+
+P2: Real vs Copilot (with Rubric) (n=48):
+  Pearson:  r =  0.8807, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.863190  ...   47  7.468997e-16  [0.77, 0.92]
+
+
+Total: Real vs Copilot (n=49):
+  Pearson:  r =  0.9232, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.921777  ...   48  1.098323e-21  [0.87, 0.96]
+
+Total: Real vs Copilot (with Rubric) (n=49):
+  Pearson:  r =  0.9059, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.890257  ...   48  2.581273e-18  [0.81, 0.94]
+
+======================================================================
+EXAM 2 
+======================================================================
+
+P1: Real vs Copilot (n=43):
+  Pearson:  r =  0.6712, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.666989  ...   42  3.830269e-07   [0.46, 0.8]
+
+P1: Real vs Copilot (with Rubric) (n=43):
+  Pearson:  r =  0.9363, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.912983  ...   42  2.964196e-18  [0.85, 0.95]
+
+P2: Real vs Copilot (n=43):
+  Pearson:  r =  0.7435, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.743072  ...   42  3.816297e-09  [0.57, 0.85]
+
+P2: Real vs Copilot (with Rubric) (n=43):
+  Pearson:  r =  0.7825, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.752308  ...   42  1.954276e-09  [0.59, 0.86]
+
+Total: Real vs Copilot (n=43):
+  Pearson:  r =  0.7576, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.755445  ...   42  1.546656e-09  [0.59, 0.86]
+
+Total: Real vs Copilot (with Rubric) (n=43):
+  Pearson:  r =  0.8817, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.849608  ...   42  1.528082e-13  [0.74, 0.92]
+
+======================================================================
+BY MODEL BREAKDOWN
+======================================================================
+
+======================================================================
+EXAM 1 - Model 1
+======================================================================
+
+P1: Real vs Copilot (n=11):
+  Pearson:  r =  0.9844, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.979534  ...   10  1.366196e-08  [0.93, 0.99]
+
+P1: Real vs Copilot (with Rubric) (n=11):
+  Pearson:  r =  0.9815, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.977569  ...   10  2.153469e-08  [0.92, 0.99]
+
+P2: Real vs Copilot (n=11):
+  Pearson:  r =  0.9048, p-value = 0.0001
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.896756  ...   10  0.000039  [0.66, 0.97]
+
+P2: Real vs Copilot (with Rubric) (n=11):
+  Pearson:  r =  0.9230, p-value = 0.0001
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.907446  ...   10  0.000023  [0.69, 0.97]
+
+Total: Real vs Copilot (n=11):
+  Pearson:  r =  0.9539, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.940657  ...   10  0.000003   [0.8, 0.98]
+
+Total: Real vs Copilot (with Rubric) (n=11):
+  Pearson:  r =  0.9682, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.947036  ...   10  1.501045e-06  [0.82, 0.99]
+
+======================================================================
+EXAM 1 - Model 2
+======================================================================
+
+P1: Real vs Copilot (n=12):
+  Pearson:  r =  0.9339, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.908271  ...   11  0.000009  [0.71, 0.97]
+
+P1: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.8185, p-value = 0.0011
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.772998  ...   11  0.000972  [0.38, 0.93]
+
+P2: Real vs Copilot (n=12):
+  Pearson:  r =  0.9782, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.962408  ...   11  7.206778e-08  [0.88, 0.99]
+
+P2: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.8468, p-value = 0.0005
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.761896  ...   11  0.001235  [0.36, 0.93]
+
+Total: Real vs Copilot (n=12):
+  Pearson:  r =  0.9774, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.959636  ...   11  1.060157e-07  [0.87, 0.99]
+
+Total: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.8713, p-value = 0.0002
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.818455  ...   11  0.000312  [0.49, 0.94]
+
+======================================================================
+EXAM 1 - Model 3
+======================================================================
+
+P1: Real vs Copilot (n=12):
+  Pearson:  r =  0.9190, p-value = 0.0000ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.918808  ...   11  0.000005  [0.74, 0.98]
+
+P1: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.8586, p-value = 0.0003
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.852738  ...   11  0.000106  [0.57, 0.96]
+
+P2: Real vs Copilot (n=12):
+  Pearson:  r =  0.9881, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.987732  ...   11  1.600266e-10  [0.96, 1.0]
+
+P2: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.9753, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.971614  ...   11  1.565071e-08  [0.9, 0.99]
+
+Total: Real vs Copilot (n=12):
+  Pearson:  r =  0.9581, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.957972  ...   11  1.319584e-07  [0.86, 0.99]
+
+Total: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.9378, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.929142  ...   11  0.000002  [0.77, 0.98]
+
+======================================================================
+EXAM 1 - Model 4
+======================================================================
+
+P1: Real vs Copilot (n=13):
+  Pearson:  r =  0.7293, p-value = 0.0047
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.713415  ...   12  0.002086    [0.29, 0.9]
+
+P1: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.7842, p-value = 0.0015
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.771606  ...   12  0.000614  [0.41, 0.92]
+
+P2: Real vs Copilot (n=13):
+  Pearson:  r =  0.9102, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.906859  ...   12  0.000004  [0.72, 0.97]
+
+P2: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.8204, p-value = 0.0006
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.806355  ...   12  0.000247  [0.48, 0.94]
+
+Total: Real vs Copilot (n=14):
+  Pearson:  r =  0.9223, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.914370  ...   13  9.208417e-07   [0.76, 0.97]
+
+Total: Real vs Copilot (with Rubric) (n=14):
+  Pearson:  r =  0.8693, p-value = 0.0001
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.861787  ...   13  0.000018  [0.62, 0.95]
+
+======================================================================
+EXAM 2 - Model 1
+======================================================================
+
+P1: Real vs Copilot (n=9):
+  Pearson:  r =  0.9781, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.978106  ...    8  4.895484e-07   [0.91, 1.0]
+
+P1: Real vs Copilot (with Rubric) (n=9):
+  Pearson:  r =  0.9918, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.956099  ...    8  0.000008  [0.82, 0.99]
+
+P2: Real vs Copilot (n=9):
+  Pearson:  r =  0.3658, p-value = 0.3329
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.344558  ...    8  0.164784   [-0.37, 0.8]
+
+P2: Real vs Copilot (with Rubric) (n=9):
+  Pearson:  r =  0.5399, p-value = 0.1335
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.437500  ...    8  0.103036  [-0.27, 0.84]
+
+Total: Real vs Copilot (n=9):
+  Pearson:  r =  0.5178, p-value = 0.1533
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.495363  ...    8  0.072716   [-0.2, 0.86]
+
+Total: Real vs Copilot (with Rubric) (n=9):
+  Pearson:  r =  0.6094, p-value = 0.0815
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.528130  ...    8  0.058302  [-0.16, 0.87]
+
+======================================================================
+EXAM 2 - Model 2
+======================================================================
+
+P1: Real vs Copilot (n=13):
+  Pearson:  r =  0.1786, p-value = 0.5593
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.156867  ...   12  0.296133  [-0.41, 0.64]
+
+P1: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.9100, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.901158  ...   12  0.000005  [0.71, 0.97]
+
+P2: Real vs Copilot (n=13):
+  Pearson:  r =  0.5773, p-value = 0.0388
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.576805  ...   12  0.015408  [0.06, 0.85]
+
+P2: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.7316, p-value = 0.0045
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.703787  ...   12  0.002485   [0.27, 0.9]
+
+Total: Real vs Copilot (n=13):
+  Pearson:  r =  0.4511, p-value = 0.1218
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.429333  ...   12  0.062764  [-0.13, 0.78]
+
+Total: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.8693, p-value = 0.0001
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.841026  ...   12  0.000082  [0.56, 0.95]
+
+======================================================================
+EXAM 2 - Model 3
+======================================================================
+
+P1: Real vs Copilot (n=14):
+  Pearson:  r =  0.8832, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.867651  ...   13  0.000014  [0.64, 0.96]
+
+P1: Real vs Copilot (with Rubric) (n=14):
+  Pearson:  r =  0.8867, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.840147  ...   13  0.000044  [0.57, 0.95]
+
+P2: Real vs Copilot (n=14):
+  Pearson:  r =  0.9508, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.946404  ...   13  4.737925e-08  [0.84, 0.98]
+
+P2: Real vs Copilot (with Rubric) (n=14):
+  Pearson:  r =  0.8800, p-value = 0.0000
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.831999  ...   13  0.000060  [0.56, 0.94]
+
+Total: Real vs Copilot (n=14):
+  Pearson:  r =  0.9675, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.963118  ...   13  4.346652e-09  [0.89, 0.99]
+
+Total: Real vs Copilot (with Rubric) (n=14):
+  Pearson:  r =  0.9355, p-value = 0.0000
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.891076  ...   13  0.000004   [0.7, 0.96]
+
+======================================================================
+EXAM 2 - Model 4
+======================================================================
+
+P1: Real vs Copilot (n=7):
+  Pearson:  r =  1.0000, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.998008  ...    6  9.872748e-09  [0.99, 1.0]
+
+P1: Real vs Copilot (with Rubric) (n=7):
+  Pearson:  r =  1.0000, p-value = 0.0000
+  ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+2   ICC3      Single fixed raters  0.952506  ...    6  0.000129  [0.75, 0.99]
+
+P2: Real vs Copilot (n=7):
+  Pearson:  r =  0.7691, p-value = 0.0432
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.765661  ...    6  0.013391  [0.13, 0.96]
+
+P2: Real vs Copilot (with Rubric) (n=7):
+  Pearson:  r =  0.8305, p-value = 0.0207
+  ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+2   ICC3      Single fixed raters  0.827519  ...    6  0.005613  [0.29, 0.97]
+
+Total: Real vs Copilot (n=7):
+  Pearson:  r =  0.8777, p-value = 0.0094
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.877721  ...    6  0.002081  [0.45, 0.98]
+
+Total: Real vs Copilot (with Rubric) (n=7):
+  Pearson:  r =  0.9090, p-value = 0.0046
+  ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+2   ICC3      Single fixed raters  0.878626  ...    6  0.002037  [0.45, 0.98]
+
+
+

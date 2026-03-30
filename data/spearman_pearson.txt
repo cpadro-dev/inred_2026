@@ -1,0 +1,290 @@
+
+======================================================================
+EXAM 1 (Examen_Parcial_1_Combined)
+======================================================================
+
+P1: Real vs Copilot (n=48):
+  Pearson:  r =  0.8194, p-value = 0.0000
+  Spearman: ρ =  0.6859, p-value = 0.0000
+
+P1: Real vs Copilot (with Rubric) (n=48):
+  Pearson:  r =  0.8629, p-value = 0.0000
+  Spearman: ρ =  0.8719, p-value = 0.0000
+
+P2: Real vs Copilot (n=48):
+  Pearson:  r =  0.9389, p-value = 0.0000
+  Spearman: ρ =  0.9390, p-value = 0.0000
+
+P2: Real vs Copilot (with Rubric) (n=48):
+  Pearson:  r =  0.8807, p-value = 0.0000
+  Spearman: ρ =  0.9443, p-value = 0.0000
+
+Total: Real vs Copilot (n=49):
+  Pearson:  r =  0.9232, p-value = 0.0000
+  Spearman: ρ =  0.8535, p-value = 0.0000
+
+Total: Real vs Copilot (with Rubric) (n=49):
+  Pearson:  r =  0.9059, p-value = 0.0000
+  Spearman: ρ =  0.9427, p-value = 0.0000
+
+======================================================================
+EXAM 2 (Examen_Parcial_2_Combined)
+======================================================================
+
+P1: Real vs Copilot (n=43):
+  Pearson:  r =  0.6712, p-value = 0.0000
+  Spearman: ρ =  0.7153, p-value = 0.0000
+
+P1: Real vs Copilot (with Rubric) (n=43):
+  Pearson:  r =  0.9363, p-value = 0.0000
+  Spearman: ρ =  0.9535, p-value = 0.0000
+
+P2: Real vs Copilot (n=43):
+  Pearson:  r =  0.7435, p-value = 0.0000
+  Spearman: ρ =  0.6697, p-value = 0.0000
+
+P2: Real vs Copilot (with Rubric) (n=43):
+  Pearson:  r =  0.7825, p-value = 0.0000
+  Spearman: ρ =  0.8826, p-value = 0.0000
+
+Total: Real vs Copilot (n=43):
+  Pearson:  r =  0.7576, p-value = 0.0000
+  Spearman: ρ =  0.7242, p-value = 0.0000
+
+Total: Real vs Copilot (with Rubric) (n=43):
+  Pearson:  r =  0.8817, p-value = 0.0000
+  Spearman: ρ =  0.9411, p-value = 0.0000
+
+======================================================================
+
+
+======================================================================
+BY MODEL BREAKDOWN
+======================================================================
+
+======================================================================
+EXAM 1 - Model 1
+======================================================================
+
+P1: Real vs Copilot (n=11):
+  Pearson:  r =  0.9844, p-value = 0.0000
+  Spearman: ρ =  0.9073, p-value = 0.0001
+
+P1: Real vs Copilot (with Rubric) (n=11):
+  Pearson:  r =  0.9815, p-value = 0.0000
+  Spearman: ρ =  0.8824, p-value = 0.0003
+
+P2: Real vs Copilot (n=11):
+  Pearson:  r =  0.9048, p-value = 0.0001
+  Spearman: ρ =  0.9786, p-value = 0.0000
+
+P2: Real vs Copilot (with Rubric) (n=11):
+  Pearson:  r =  0.9230, p-value = 0.0001
+  Spearman: ρ =  0.9908, p-value = 0.0000
+
+Total: Real vs Copilot (n=11):
+  Pearson:  r =  0.9539, p-value = 0.0000
+  Spearman: ρ =  0.9514, p-value = 0.0000
+
+Total: Real vs Copilot (with Rubric) (n=11):
+  Pearson:  r =  0.9682, p-value = 0.0000
+  Spearman: ρ =  0.9892, p-value = 0.0000
+
+======================================================================
+EXAM 1 - Model 2
+======================================================================
+
+P1: Real vs Copilot (n=12):
+  Pearson:  r =  0.9339, p-value = 0.0000
+  Spearman: ρ =  0.7759, p-value = 0.0030
+
+P1: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.8185, p-value = 0.0011
+  Spearman: ρ =  0.9835, p-value = 0.0000
+
+P2: Real vs Copilot (n=12):
+  Pearson:  r =  0.9782, p-value = 0.0000
+  Spearman: ρ =  0.9975, p-value = 0.0000
+
+P2: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.8468, p-value = 0.0005
+  Spearman: ρ =  0.9900, p-value = 0.0000
+
+Total: Real vs Copilot (n=12):
+  Pearson:  r =  0.9774, p-value = 0.0000
+  Spearman: ρ =  0.8989, p-value = 0.0001
+
+Total: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.8713, p-value = 0.0002
+  Spearman: ρ =  0.9975, p-value = 0.0000
+
+======================================================================
+EXAM 1 - Model 3
+======================================================================
+
+P1: Real vs Copilot (n=12):
+  Pearson:  r =  0.9190, p-value = 0.0000
+  Spearman: ρ =  0.8403, p-value = 0.0006
+
+P1: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.8586, p-value = 0.0003
+  Spearman: ρ =  0.9024, p-value = 0.0001
+
+P2: Real vs Copilot (n=12):
+  Pearson:  r =  0.9881, p-value = 0.0000
+  Spearman: ρ =  0.9503, p-value = 0.0000
+
+P2: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.9753, p-value = 0.0000
+  Spearman: ρ =  0.9802, p-value = 0.0000
+
+Total: Real vs Copilot (n=12):
+  Pearson:  r =  0.9581, p-value = 0.0000
+  Spearman: ρ =  0.9250, p-value = 0.0000
+
+Total: Real vs Copilot (with Rubric) (n=12):
+  Pearson:  r =  0.9378, p-value = 0.0000
+  Spearman: ρ =  0.9755, p-value = 0.0000
+
+======================================================================
+EXAM 1 - Model 4
+======================================================================
+
+P1: Real vs Copilot (n=13):
+  Pearson:  r =  0.7293, p-value = 0.0047
+  Spearman: ρ =  0.5489, p-value = 0.0521
+
+P1: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.7842, p-value = 0.0015
+  Spearman: ρ =  0.7323, p-value = 0.0044
+
+P2: Real vs Copilot (n=13):
+  Pearson:  r =  0.9102, p-value = 0.0000
+  Spearman: ρ =  0.9156, p-value = 0.0000
+
+P2: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.8204, p-value = 0.0006
+  Spearman: ρ =  0.8528, p-value = 0.0002
+
+Total: Real vs Copilot (n=14):
+  Pearson:  r =  0.9223, p-value = 0.0000
+  Spearman: ρ =  0.8982, p-value = 0.0000
+
+Total: Real vs Copilot (with Rubric) (n=14):
+  Pearson:  r =  0.8693, p-value = 0.0001
+  Spearman: ρ =  0.8803, p-value = 0.0000
+
+======================================================================
+EXAM 2 - Model 1
+======================================================================
+
+P1: Real vs Copilot (n=9):
+  Pearson:  r =  0.9781, p-value = 0.0000
+  Spearman: ρ =  0.8040, p-value = 0.0090
+
+P1: Real vs Copilot (with Rubric) (n=9):
+  Pearson:  r =  0.9918, p-value = 0.0000
+  Spearman: ρ =  1.0000, p-value = 0.0000
+
+P2: Real vs Copilot (n=9):
+  Pearson:  r =  0.3658, p-value = 0.3329
+  Spearman: ρ =  0.7161, p-value = 0.0300
+
+P2: Real vs Copilot (with Rubric) (n=9):
+  Pearson:  r =  0.5399, p-value = 0.1335
+  Spearman: ρ =  0.9688, p-value = 0.0000
+
+Total: Real vs Copilot (n=9):
+  Pearson:  r =  0.5178, p-value = 0.1533
+  Spearman: ρ =  0.7614, p-value = 0.0172
+
+Total: Real vs Copilot (with Rubric) (n=9):
+  Pearson:  r =  0.6094, p-value = 0.0815
+  Spearman: ρ =  0.8600, p-value = 0.0029
+
+======================================================================
+EXAM 2 - Model 2
+======================================================================
+
+P1: Real vs Copilot (n=13):
+  Pearson:  r =  0.1786, p-value = 0.5593
+  Spearman: ρ =  0.5510, p-value = 0.0510
+
+P1: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.9100, p-value = 0.0000
+  Spearman: ρ =  0.9107, p-value = 0.0000
+
+P2: Real vs Copilot (n=13):
+  Pearson:  r =  0.5773, p-value = 0.0388
+  Spearman: ρ =  0.3817, p-value = 0.1981
+
+P2: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.7316, p-value = 0.0045
+  Spearman: ρ =  0.8246, p-value = 0.0005
+
+Total: Real vs Copilot (n=13):
+  Pearson:  r =  0.4511, p-value = 0.1218
+  Spearman: ρ =  0.5157, p-value = 0.0712
+
+Total: Real vs Copilot (with Rubric) (n=13):
+  Pearson:  r =  0.8693, p-value = 0.0001
+  Spearman: ρ =  0.8937, p-value = 0.0000
+
+======================================================================
+EXAM 2 - Model 3
+======================================================================
+
+P1: Real vs Copilot (n=14):
+  Pearson:  r =  0.8832, p-value = 0.0000
+  Spearman: ρ =  0.9878, p-value = 0.0000
+
+P1: Real vs Copilot (with Rubric) (n=14):
+  Pearson:  r =  0.8867, p-value = 0.0000
+  Spearman: ρ =  0.8525, p-value = 0.0001
+
+P2: Real vs Copilot (n=14):
+  Pearson:  r =  0.9508, p-value = 0.0000
+  Spearman: ρ =  0.8421, p-value = 0.0002
+
+P2: Real vs Copilot (with Rubric) (n=14):
+  Pearson:  r =  0.8800, p-value = 0.0000
+  Spearman: ρ =  0.8716, p-value = 0.0000
+
+Total: Real vs Copilot (n=14):
+  Pearson:  r =  0.9675, p-value = 0.0000
+  Spearman: ρ =  0.9079, p-value = 0.0000
+
+Total: Real vs Copilot (with Rubric) (n=14):
+  Pearson:  r =  0.9355, p-value = 0.0000
+  Spearman: ρ =  0.9383, p-value = 0.0000
+
+======================================================================
+EXAM 2 - Model 4
+======================================================================
+
+P1: Real vs Copilot (n=7):
+  Pearson:  r =  1.0000, p-value = 0.0000
+  Spearman: ρ =  1.0000, p-value = 0.0000
+
+P1: Real vs Copilot (with Rubric) (n=7):
+  Pearson:  r =  1.0000, p-value = 0.0000
+  Spearman: ρ =  1.0000, p-value = 0.0000
+
+P2: Real vs Copilot (n=7):
+  Pearson:  r =  0.7691, p-value = 0.0432
+  Spearman: ρ =  0.8119, p-value = 0.0266
+
+P2: Real vs Copilot (with Rubric) (n=7):
+  Pearson:  r =  0.8305, p-value = 0.0207
+  Spearman: ρ =  0.8922, p-value = 0.0069
+
+Total: Real vs Copilot (n=7):
+  Pearson:  r =  0.8777, p-value = 0.0094
+  Spearman: ρ =  0.8602, p-value = 0.0130
+
+Total: Real vs Copilot (with Rubric) (n=7):
+  Pearson:  r =  0.9090, p-value = 0.0046
+  Spearman: ρ =  0.9321, p-value = 0.0022
+
+======================================================================
+

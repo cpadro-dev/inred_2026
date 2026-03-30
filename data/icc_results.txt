@@ -1,0 +1,610 @@
+
+============================================================
+EXAM 1: Comparison (Real vs Copilot)
+============================================================
+
+P1 Data (first few rows):
+   ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+0   1      4.0             4.0                 4.0
+1   2      4.0             3.0                 4.0
+2   3      4.0             4.0                 4.0
+3   4      4.0             4.0                 4.0
+4   5      4.0             4.0                 4.0
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.827520  ...   96  1.944646e-28  [0.74, 0.89]
+1   ICC2     Single random raters  0.828883  ...   94  1.360254e-30   [0.73, 0.9]
+2   ICC3      Single fixed raters  0.849013  ...   94  1.360254e-30  [0.77, 0.91]
+3  ICC1k  Average raters absolute  0.935037  ...   96  1.944646e-28   [0.9, 0.96]
+4  ICC2k    Average random raters  0.935616  ...   94  1.360254e-30  [0.89, 0.96]
+5  ICC3k     Average fixed raters  0.944038  ...   94  1.360254e-30  [0.91, 0.97]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+   ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+0   1      0.6             1.2                 0.6
+1   2      6.0             2.4                 0.6
+2   3      6.0             6.0                 6.0
+3   4      6.0             6.0                 6.0
+4   5      6.0             6.0                 6.0
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.900472  ...   96  2.336155e-39  [0.85, 0.94]
+1   ICC2     Single random raters  0.900903  ...   94  2.405537e-41  [0.84, 0.94]
+2   ICC3      Single fixed raters  0.912745  ...   94  2.405537e-41  [0.86, 0.95]
+3  ICC1k  Average raters absolute  0.964466  ...   96  2.336155e-39  [0.94, 0.98]
+4  ICC2k    Average random raters  0.964631  ...   94  2.405537e-41  [0.94, 0.98]
+5  ICC3k     Average fixed raters  0.969118  ...   94  2.405537e-41  [0.95, 0.98]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+   ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+0   1         4.6                5.0                    4.6
+1   2        10.0                5.0                    4.6
+2   3        10.0               10.0                   10.0
+3   4        10.0               10.0                   10.0
+4   5        10.0               10.0                   10.0
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.898082  ...   98  1.182940e-39  [0.84, 0.94]
+1   ICC2     Single random raters  0.898748  ...   96  4.010653e-43  [0.82, 0.94]
+2   ICC3      Single fixed raters  0.916700  ...   96  4.010653e-43  [0.87, 0.95]
+3  ICC1k  Average raters absolute  0.963551  ...   98  1.182940e-39  [0.94, 0.98]
+4  ICC2k    Average random raters  0.963806  ...   96  4.010653e-43  [0.93, 0.98]
+5  ICC3k     Average fixed raters  0.970601  ...   96  4.010653e-43  [0.95, 0.98]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 2: Comparison (Real vs Copilot)
+============================================================
+
+P1 Data (first few rows):
+   ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+0   1      3.5            3.15                 3.5
+1   2      3.5            1.40                 3.5
+2   3      3.5            3.50                 3.5
+3   4      3.5            3.50                 3.5
+4   5      3.5            3.50                 3.5
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.757252  ...   86  9.144563e-20  [0.64, 0.85]
+1   ICC2     Single random raters  0.758251  ...   84  3.288905e-20  [0.64, 0.85]
+2   ICC3      Single fixed raters  0.767731  ...   84  3.288905e-20  [0.65, 0.86]
+3  ICC1k  Average raters absolute  0.903461  ...   86  9.144563e-20  [0.84, 0.94]
+4  ICC2k    Average random raters  0.903934  ...   84  3.288905e-20  [0.84, 0.94]
+5  ICC3k     Average fixed raters  0.908392  ...   84  3.288905e-20  [0.85, 0.95]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+   ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+0   1      2.5             4.0                 3.5
+1   2      5.0             4.5                 5.0
+2   3      5.0             4.0                 5.0
+3   4      5.0             4.5                 5.0
+4   5      5.0             4.5                 5.0
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.753800  ...   86  1.585533e-19  [0.63, 0.85]
+1   ICC2     Single random raters  0.755025  ...   84  4.056594e-20  [0.63, 0.85]
+2   ICC3      Single fixed raters  0.766459  ...   84  4.056594e-20  [0.65, 0.86]
+3  ICC1k  Average raters absolute  0.901819  ...   86  1.585533e-19  [0.84, 0.94]
+4  ICC2k    Average random raters  0.902402  ...   84  4.056594e-20  [0.84, 0.94]
+5  ICC3k     Average fixed raters  0.907798  ...   84  4.056594e-20  [0.85, 0.95]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+   ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+0   1         6.0               7.15                    7.0
+1   2         8.5               5.90                    8.5
+2   3         8.5               7.50                    8.5
+3   4         8.5               8.00                    8.5
+4   5         8.5               8.00                    8.5
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.777947  ...   86  2.777516e-21  [0.67, 0.86]
+1   ICC2     Single random raters  0.779729  ...   84  1.225763e-22  [0.66, 0.87]
+2   ICC3      Single fixed raters  0.798961  ...   84  1.225763e-22  [0.69, 0.88]
+3  ICC1k  Average raters absolute  0.913121  ...   86  2.777516e-21  [0.86, 0.95]
+4  ICC2k    Average random raters  0.913938  ...   84  1.225763e-22  [0.85, 0.95]
+5  ICC3k     Average fixed raters  0.922615  ...   84  1.225763e-22  [0.87, 0.96]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 1: Comparison (Real vs Copilot) - MODEL 1
+============================================================
+
+P1 Data (first few rows):
+    ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+0    1      4.0             4.0                 4.0
+3    4      4.0             4.0                 4.0
+5    6      4.0             4.0                 4.0
+9   10      4.0             4.0                 4.0
+14  15      4.0             4.0                 4.0
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.970362  ...   22  6.302417e-16  [0.92, 0.99]
+1   ICC2     Single random raters  0.970373  ...   20  5.694714e-15  [0.92, 0.99]
+2   ICC3      Single fixed raters  0.971515  ...   20  5.694714e-15  [0.92, 0.99]
+3  ICC1k  Average raters absolute  0.989921  ...   22  6.302417e-16   [0.97, 1.0]
+4  ICC2k    Average random raters  0.989925  ...   20  5.694714e-15   [0.97, 1.0]
+5  ICC3k     Average fixed raters  0.990321  ...   20  5.694714e-15   [0.97, 1.0]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+    ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+0    1      0.6             1.2                 0.6
+3    4      6.0             6.0                 6.0
+5    6      6.0             6.0                 6.0
+9   10      6.0             6.0                 6.0
+14  15      6.0             6.0                 6.0
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.926379  ...   22  1.200519e-11  [0.82, 0.98]
+1   ICC2     Single random raters  0.926450  ...   20  4.664229e-11  [0.82, 0.98]
+2   ICC3      Single fixed raters  0.929116  ...   20  4.664229e-11  [0.82, 0.98]
+3  ICC1k  Average raters absolute  0.974193  ...   22  1.200519e-11  [0.93, 0.99]
+4  ICC2k    Average random raters  0.974219  ...   20  4.664229e-11  [0.93, 0.99]
+5  ICC3k     Average fixed raters  0.975200  ...   20  4.664229e-11  [0.93, 0.99]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+    ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+0    1         4.6                5.0                    4.6
+3    4        10.0               10.0                   10.0
+5    6        10.0               10.0                   10.0
+9   10        10.0               10.0                   10.0
+14  15        10.0               10.0                   10.0
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.955616  ...   22  5.086494e-14  [0.89, 0.99]
+1   ICC2     Single random raters  0.955703  ...   20  1.156188e-13  [0.88, 0.99]
+2   ICC3      Single fixed raters  0.961411  ...   20  1.156188e-13   [0.9, 0.99]
+3  ICC1k  Average raters absolute  0.984754  ...   22  5.086494e-14   [0.96, 1.0]
+4  ICC2k    Average random raters  0.984785  ...   20  1.156188e-13   [0.96, 1.0]
+5  ICC3k     Average fixed raters  0.986797  ...   20  1.156188e-13   [0.96, 1.0]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 2: Comparison (Real vs Copilot) - MODEL 1
+============================================================
+
+P1 Data (first few rows):
+    ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+0    1      3.5            3.15                 3.5
+2    3      3.5            3.50                 3.5
+3    4      3.5            3.50                 3.5
+4    5      3.5            3.50                 3.5
+15  16      3.5            3.50                 3.5
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.960665  ...   18  3.336381e-12  [0.89, 0.99]
+1   ICC2     Single random raters  0.960645  ...   16  4.576653e-11  [0.89, 0.99]
+2   ICC3      Single fixed raters  0.959219  ...   16  4.576653e-11  [0.88, 0.99]
+3  ICC1k  Average raters absolute  0.986535  ...   18  3.336381e-12   [0.96, 1.0]
+4  ICC2k    Average random raters  0.986528  ...   16  4.576653e-11   [0.96, 1.0]
+5  ICC3k     Average fixed raters  0.986026  ...   16  4.576653e-11   [0.96, 1.0]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+    ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+0    1      2.5            4.00                 3.5
+2    3      5.0            4.00                 5.0
+3    4      5.0            4.50                 5.0
+4    5      5.0            4.50                 5.0
+15  16      5.0            4.25                 5.0
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+0   ICC1   Single raters absolute  0.606557  ...   18  0.001148  [0.23, 0.88]
+1   ICC2     Single random raters  0.609690  ...   16  0.001197  [0.24, 0.88]
+2   ICC3      Single fixed raters  0.624612  ...   16  0.001197  [0.23, 0.89]
+3  ICC1k  Average raters absolute  0.822222  ...   18  0.001148  [0.47, 0.96]
+4  ICC2k    Average random raters  0.824136  ...   16  0.001197  [0.48, 0.96]
+5  ICC3k     Average fixed raters  0.833103  ...   16  0.001197  [0.48, 0.96]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+    ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+0    1         6.0               7.15                    7.0
+2    3         8.5               7.50                    8.5
+3    4         8.5               8.00                    8.5
+4    5         8.5               8.00                    8.5
+15  16         8.5               7.75                    8.5
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+0   ICC1   Single raters absolute  0.671328  ...   18  0.000280   [0.31, 0.9]
+1   ICC2     Single random raters  0.674925  ...   16  0.000248   [0.32, 0.9]
+2   ICC3      Single fixed raters  0.697835  ...   16  0.000248  [0.34, 0.91]
+3  ICC1k  Average raters absolute  0.859701  ...   18  0.000280  [0.58, 0.97]
+4  ICC2k    Average random raters  0.861661  ...   16  0.000248  [0.59, 0.97]
+5  ICC3k     Average fixed raters  0.873871  ...   16  0.000248  [0.61, 0.97]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 1: Comparison (Real vs Copilot) - MODEL 4
+============================================================
+
+P1 Data (first few rows):
+    ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+1    2      4.0             3.0                 4.0
+19  20      4.0             2.0                 4.0
+21  22      4.0             0.0                 0.4
+26  27      NaN             1.0                 0.0
+28  29      4.0             2.4                 4.0
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.586012  ...   26  2.012553e-04  [0.27, 0.83]
+1   ICC2     Single random raters  0.616343  ...   24  1.760543e-07  [0.16, 0.86]
+2   ICC3      Single fixed raters  0.789980  ...   24  1.760543e-07  [0.56, 0.92]
+3  ICC1k  Average raters absolute  0.809400  ...   26  2.012553e-04  [0.53, 0.94]
+4  ICC2k    Average random raters  0.828164  ...   24  1.760543e-07  [0.36, 0.95]
+5  ICC3k     Average fixed raters  0.918596  ...   24  1.760543e-07  [0.79, 0.97]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+    ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+1    2      6.0             2.4                 0.6
+19  20      0.6             0.6                 0.6
+21  22      6.0             6.0                 6.0
+26  27      NaN             3.6                 0.6
+28  29      6.0             6.0                 6.0
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.880823  ...   26  7.402019e-11  [0.73, 0.96]
+1   ICC2     Single random raters  0.881553  ...   24  4.355486e-11  [0.72, 0.96]
+2   ICC3      Single fixed raters  0.898040  ...   24  4.355486e-11  [0.77, 0.96]
+3  ICC1k  Average raters absolute  0.956846  ...   26  7.402019e-11  [0.89, 0.99]
+4  ICC2k    Average random raters  0.957133  ...   24  4.355486e-11  [0.89, 0.99]
+5  ICC3k     Average fixed raters  0.963535  ...   24  4.355486e-11  [0.91, 0.99]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+    ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+1    2       10.00                5.0                    4.6
+19  20        4.60                3.0                    4.6
+21  22       10.00                6.0                    6.4
+26  27        4.65                4.0                    0.6
+28  29       10.00                8.4                   10.0
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.827708  ...   28  1.918223e-09  [0.64, 0.93]
+1   ICC2     Single random raters  0.831761  ...   26  1.047479e-11  [0.54, 0.94]
+2   ICC3      Single fixed raters  0.894906  ...   26  1.047479e-11  [0.77, 0.96]
+3  ICC1k  Average raters absolute  0.935117  ...   28  1.918223e-09  [0.84, 0.98]
+4  ICC2k    Average random raters  0.936836  ...   26  1.047479e-11  [0.78, 0.98]
+5  ICC3k     Average fixed raters  0.962329  ...   26  1.047479e-11  [0.91, 0.99]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 2: Comparison (Real vs Copilot) - MODEL 4
+============================================================
+
+P1 Data (first few rows):
+    ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+5    6      3.5             3.5                 3.5
+11  12      3.5             3.5                 3.5
+13  14      3.5             3.5                 3.5
+23  24      3.5             3.5                 3.5
+25  26      3.5             3.5                 3.5
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval        CI95%
+0   ICC1   Single raters absolute  0.970893  ...   14  1.030656e-10  [0.9, 0.99]
+1   ICC2     Single random raters  0.970893  ...   12  1.445468e-09  [0.9, 0.99]
+2   ICC3      Single fixed raters  0.970893  ...   12  1.445468e-09  [0.9, 0.99]
+3  ICC1k  Average raters absolute  0.990106  ...   14  1.030656e-10  [0.97, 1.0]
+4  ICC2k    Average random raters  0.990106  ...   12  1.445468e-09  [0.97, 1.0]
+5  ICC3k     Average fixed raters  0.990106  ...   12  1.445468e-09  [0.96, 1.0]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+    ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+5    6      2.0            1.50                 2.5
+11  12      1.5            3.25                 3.5
+13  14      5.0            4.25                 5.0
+23  24      5.0            4.00                 5.0
+25  26      3.5            1.75                 3.5
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+0   ICC1   Single raters absolute  0.813536  ...   14  0.000032   [0.5, 0.96]
+1   ICC2     Single random raters  0.815195  ...   12  0.000037   [0.5, 0.96]
+2   ICC3      Single fixed raters  0.837553  ...   12  0.000037  [0.53, 0.97]
+3  ICC1k  Average raters absolute  0.929022  ...   14  0.000032  [0.75, 0.99]
+4  ICC2k    Average random raters  0.929742  ...   12  0.000037  [0.75, 0.99]
+5  ICC3k     Average fixed raters  0.939274  ...   12  0.000037  [0.77, 0.99]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+    ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+5    6         5.5               5.00                    6.0
+11  12         5.0               6.75                    7.0
+13  14         8.5               7.75                    8.5
+23  24         8.5               7.50                    8.5
+25  26         7.0               5.25                    7.0
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.894809  ...   14  7.032459e-07  [0.69, 0.98]
+1   ICC2     Single random raters  0.894999  ...   12  2.201379e-06  [0.69, 0.98]
+2   ICC3      Single fixed raters  0.899876  ...   12  2.201379e-06  [0.68, 0.98]
+3  ICC1k  Average raters absolute  0.962292  ...   14  7.032459e-07  [0.87, 0.99]
+4  ICC2k    Average random raters  0.962365  ...   12  2.201379e-06  [0.87, 0.99]
+5  ICC3k     Average fixed raters  0.964238  ...   12  2.201379e-06  [0.87, 0.99]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 1: Comparison (Real vs Copilot) - MODEL 2
+============================================================
+
+P1 Data (first few rows):
+    ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+2    3      4.0             4.0                 4.0
+4    5      4.0             4.0                 4.0
+6    7      4.0             4.0                 4.0
+10  11      4.0             4.0                 4.0
+11  12      4.0             4.0                 4.0
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.884091  ...   24  2.816609e-10  [0.73, 0.96]
+1   ICC2     Single random raters  0.884142  ...   22  9.363452e-10  [0.73, 0.96]
+2   ICC3      Single fixed raters  0.885301  ...   22  9.363452e-10  [0.73, 0.96]
+3  ICC1k  Average raters absolute  0.958128  ...   24  2.816609e-10  [0.89, 0.99]
+4  ICC2k    Average random raters  0.958148  ...   22  9.363452e-10  [0.89, 0.99]
+5  ICC3k     Average fixed raters  0.958601  ...   22  9.363452e-10  [0.89, 0.99]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+    ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+2    3      6.0             6.0                 6.0
+4    5      6.0             6.0                 6.0
+6    7      6.0             6.0                 6.0
+10  11      6.0             6.0                 6.0
+11  12      6.0             6.0                 6.0
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.805042  ...   24  1.051095e-07  [0.58, 0.93]
+1   ICC2     Single random raters  0.807045  ...   22  5.082495e-08  [0.57, 0.93]
+2   ICC3      Single fixed raters  0.832702  ...   22  5.082495e-08  [0.63, 0.94]
+3  ICC1k  Average raters absolute  0.925306  ...   24  1.051095e-07  [0.81, 0.98]
+4  ICC2k    Average random raters  0.926186  ...   22  5.082495e-08   [0.8, 0.98]
+5  ICC3k     Average fixed raters  0.937234  ...   22  5.082495e-08  [0.83, 0.98]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+    ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+2    3        10.0               10.0                   10.0
+4    5        10.0               10.0                   10.0
+6    7        10.0               10.0                   10.0
+10  11        10.0               10.0                   10.0
+11  12        10.0               10.0                   10.0
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.873544  ...   24  7.682307e-10  [0.71, 0.96]
+1   ICC2     Single random raters  0.874424  ...   22  4.429551e-10   [0.7, 0.96]
+2   ICC3      Single fixed raters  0.893068  ...   22  4.429551e-10  [0.75, 0.96]
+3  ICC1k  Average raters absolute  0.953967  ...   24  7.682307e-10  [0.88, 0.99]
+4  ICC2k    Average random raters  0.954317  ...   22  4.429551e-10  [0.88, 0.99]
+5  ICC3k     Average fixed raters  0.961620  ...   22  4.429551e-10   [0.9, 0.99]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 2: Comparison (Real vs Copilot) - MODEL 2
+============================================================
+
+P1 Data (first few rows):
+    ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+1    2      3.5            1.40                3.50
+10  11      1.2            3.50                0.35
+12  13      2.3            0.70                0.35
+14  15      3.5            1.75                3.50
+18  19      3.5            1.40                3.50
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+0   ICC1   Single raters absolute  0.411416  ...   26  0.007668  [0.08, 0.73]
+1   ICC2     Single random raters  0.430285  ...   24  0.002956  [0.11, 0.74]
+2   ICC3      Single fixed raters  0.476072  ...   24  0.002956  [0.13, 0.77]
+3  ICC1k  Average raters absolute  0.677104  ...   26  0.007668   [0.2, 0.89]
+4  ICC2k    Average random raters  0.693795  ...   24  0.002956   [0.27, 0.9]
+5  ICC3k     Average fixed raters  0.731614  ...   24  0.002956  [0.32, 0.91]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+    ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+1    2      5.0             4.5                5.00
+10  11      2.5             4.5                5.00
+12  13      2.5             4.5                0.35
+14  15      1.5             2.0                3.00
+18  19      5.0             4.5                5.00
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+0   ICC1   Single raters absolute  0.626188  ...   26  0.000065  [0.32, 0.85]
+1   ICC2     Single random raters  0.622454  ...   24  0.000175   [0.3, 0.85]
+2   ICC3      Single fixed raters  0.604342  ...   24  0.000175  [0.29, 0.84]
+3  ICC1k  Average raters absolute  0.834037  ...   26  0.000065  [0.59, 0.94]
+4  ICC2k    Average random raters  0.831821  ...   24  0.000175  [0.56, 0.94]
+5  ICC3k     Average fixed raters  0.820862  ...   24  0.000175  [0.54, 0.94]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+    ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+1    2         8.5               5.90                   8.50
+10  11         3.7               8.00                   5.35
+12  13         4.8               5.20                   0.70
+14  15         5.0               3.75                   6.50
+18  19         8.5               5.90                   8.50
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2      pval         CI95%
+0   ICC1   Single raters absolute  0.589975  ...   26  0.000181  [0.27, 0.83]
+1   ICC2     Single random raters  0.592548  ...   24  0.000177  [0.28, 0.83]
+2   ICC3      Single fixed raters  0.603918  ...   24  0.000177  [0.28, 0.84]
+3  ICC1k  Average raters absolute  0.811911  ...   26  0.000181  [0.53, 0.94]
+4  ICC2k    Average random raters  0.813531  ...   24  0.000177  [0.54, 0.94]
+5  ICC3k     Average fixed raters  0.820601  ...   24  0.000177  [0.54, 0.94]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 1: Comparison (Real vs Copilot) - MODEL 3
+============================================================
+
+P1 Data (first few rows):
+    ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+7    8      0.0             0.0                 0.0
+8    9      4.0             4.0                 4.0
+12  13      4.0             4.0                 4.0
+13  14      4.0             4.0                 4.0
+16  17      3.0             4.0                 3.0
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.890648  ...   24  1.436946e-10  [0.75, 0.96]
+1   ICC2     Single random raters  0.891048  ...   22  1.960089e-10  [0.74, 0.96]
+2   ICC3      Single fixed raters  0.900915  ...   22  1.960089e-10  [0.76, 0.97]
+3  ICC1k  Average raters absolute  0.960683  ...   24  1.436946e-10   [0.9, 0.99]
+4  ICC2k    Average random raters  0.960838  ...   22  1.960089e-10   [0.9, 0.99]
+5  ICC3k     Average fixed raters  0.964636  ...   22  1.960089e-10  [0.91, 0.99]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+    ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+7    8      6.0             5.7                 6.0
+8    9      1.5             1.2                 0.6
+12  13      6.0             6.0                 6.0
+13  14      6.0             6.0                 6.0
+16  17      6.0             6.0                 6.0
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.980835  ...   24  1.708793e-19  [0.95, 0.99]
+1   ICC2     Single random raters  0.980842  ...   22  1.718028e-18  [0.95, 0.99]
+2   ICC3      Single fixed raters  0.982036  ...   22  1.718028e-18  [0.95, 0.99]
+3  ICC1k  Average raters absolute  0.993529  ...   24  1.708793e-19   [0.98, 1.0]
+4  ICC2k    Average random raters  0.993532  ...   22  1.718028e-18   [0.98, 1.0]
+5  ICC3k     Average fixed raters  0.993939  ...   22  1.718028e-18   [0.98, 1.0]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+    ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+7    8         6.0                6.0                    6.0
+8    9         5.5                5.0                    4.6
+12  13        10.0               10.0                   10.0
+13  14        10.0               10.0                   10.0
+16  17         9.0               10.0                    9.0
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.943001  ...   24  7.084347e-14  [0.86, 0.98]
+1   ICC2     Single random raters  0.943121  ...   22  1.476284e-13  [0.86, 0.98]
+2   ICC3      Single fixed raters  0.949112  ...   22  1.476284e-13  [0.87, 0.98]
+3  ICC1k  Average raters absolute  0.980250  ...   24  7.084347e-14  [0.95, 0.99]
+4  ICC2k    Average random raters  0.980293  ...   22  1.476284e-13  [0.95, 0.99]
+5  ICC3k     Average fixed raters  0.982442  ...   22  1.476284e-13  [0.95, 0.99]
+
+[6 rows x 8 columns]
+
+============================================================
+EXAM 2: Comparison (Real vs Copilot) - MODEL 3
+============================================================
+
+P1 Data (first few rows):
+    ID  P1_real  P1_Copilot_5.4  P1_Copilot_5.4_Rub
+6    7      3.5            3.50                 3.5
+7    8      3.5            3.50                 3.5
+8    9      3.5            3.50                 3.5
+9   10      2.3            1.05                 1.2
+16  17      3.5            3.50                 3.5
+
+ICC Results for P1 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.903327  ...   28  8.389427e-13  [0.79, 0.96]
+1   ICC2     Single random raters  0.903137  ...   26  7.315373e-12  [0.78, 0.96]
+2   ICC3      Single fixed raters  0.897852  ...   26  7.315373e-12  [0.77, 0.96]
+3  ICC1k  Average raters absolute  0.965556  ...   28  8.389427e-13  [0.92, 0.99]
+4  ICC2k    Average random raters  0.965484  ...   26  7.315373e-12  [0.92, 0.99]
+5  ICC3k     Average fixed raters  0.963463  ...   26  7.315373e-12  [0.91, 0.99]
+
+[6 rows x 8 columns]
+
+P2 Data (first few rows):
+    ID  P2_real  P2_Copilot_5.4  P2_Copilot_5.4_Rub
+6    7     5.00            4.25                5.00
+7    8     0.35            0.50                0.35
+8    9     4.50            4.00                5.00
+9   10     4.50            4.25                5.00
+16  17     5.00            4.25                5.00
+
+ICC Results for P2 Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.862632  ...   28  9.496902e-11  [0.71, 0.95]
+1   ICC2     Single random raters  0.863289  ...   26  8.511206e-11   [0.7, 0.95]
+2   ICC3      Single fixed raters  0.875865  ...   26  8.511206e-11  [0.73, 0.95]
+3  ICC1k  Average raters absolute  0.949595  ...   28  9.496902e-11  [0.88, 0.98]
+4  ICC2k    Average random raters  0.949860  ...   26  8.511206e-11  [0.88, 0.98]
+5  ICC3k     Average fixed raters  0.954888  ...   26  8.511206e-11  [0.89, 0.98]
+
+[6 rows x 8 columns]
+
+Total Data (first few rows):
+    ID  Total_real  Total_Copilot_5.4  Total_Copilot_5.4_Rub
+6    7        8.50               7.75                   8.50
+7    8        3.85               4.00                   3.85
+8    9        8.00               7.50                   8.50
+9   10        6.80               5.30                   6.20
+16  17        8.50               7.75                   8.50
+
+ICC Results for Total Scores:
+    Type              Description       ICC  ...  df2          pval         CI95%
+0   ICC1   Single raters absolute  0.902398  ...   28  9.551070e-13  [0.78, 0.96]
+1   ICC2     Single random raters  0.902706  ...   26  1.218719e-12  [0.78, 0.96]
+2   ICC3      Single fixed raters  0.911340  ...   26  1.218719e-12   [0.8, 0.97]
+3  ICC1k  Average raters absolute  0.965202  ...   28  9.551070e-13  [0.92, 0.99]
+4  ICC2k    Average random raters  0.965319  ...   26  1.218719e-12  [0.91, 0.99]
+5  ICC3k     Average fixed raters  0.968590  ...   26  1.218719e-12  [0.92, 0.99]
+
+[6 rows x 8 columns]
